@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Patrick Silva Figueiredo
 
-<!--
-**Patricksf-silva/Patricksf-silva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciências da Computação  
+🔧 Foco em Redes, DevOps e Cibersegurança  
+📍 Rio de Janeiro - RJ  
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias que estudo:
+- Redes: TCP/IP, DNS, VLANs
+- DevOps: Git, Docker, Linux
+- Linguagens: Python, Bash
+- Ferramentas: GitHub, Nmap, Wireshark
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Meus Projetos
+🔹 Em breve você verá meus projetos aqui!
+
+📫 Vamos nos conectar no [LinkedIn](https://www.linkedin.com/in/patrick-silva-figueiredo/)
